@@ -1,0 +1,376 @@
+[center][size=20][b][color=#1B2FA0]البرامج الأساسية بعد الفورمات[/color][/b][/size]
+[size=13][color=#365B82]مجموعة مختارة من البرامج المجانية الرسمية بروابطها وإصداراتها وتاريخ آخر فحص — تتحدث تلقائياً[/color][/size]
+[size=13]النسخة التفاعلية (بحث وفلترة وأوامر تثبيت جماعي): [url=https://almoatn.blogspot.com/p/blog-page_68.html]https://almoatn.blogspot.com/p/blog-page_68.html[/url][/size][/center]
+
+[size=16][b][color=#1B2FA0]متصفحات (11)[/color][/b][/size]
+
+[b]Google Chrome[/b] [color=#365B82]v159.0.8154.34[/color] — المتصفح الأكثر انتشارًا مع مزامنة كاملة لحساب جوجل
+[size=12][url=https://www.google.com/chrome/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/google-chrome-download-2026.html]الشرح في المدونة[/url][/size]
+
+[b]Brave[/b] [color=#365B82]v1.100.59[/color] — متصفح بحاجب إعلانات وتتبع مدمج
+[size=12][url=https://brave.com/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/02/brave-browser.html]الشرح في المدونة[/url][/size]
+
+[b]Kiwi Browser[/b] — متصفح أندرويد يدعم إضافات كروم
+[size=12][url=https://play.google.com/store/apps/details?id=com.kiwibrowser.browser]الموقع الرسمي[/url][/size]
+
+[b]LibreWolf[/b] [color=#365B82]v161.0-1[/color] — نسخة فايرفوكس بخصوصية مشددة وبدون تتبع
+[size=12][url=https://librewolf.net/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe]تحميل مباشر[/url][/size]
+
+[b]Microsoft Edge[/b] [color=#365B82]v158.0.4370.45[/color] — متصفح مايكروسوفت المدمج مع ويندوز
+[size=12][url=https://www.microsoft.com/edge/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseX64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/02/microsoft-edge-12102277128-final-update.html]الشرح في المدونة[/url][/size]
+
+[b]Mozilla Firefox[/b] [color=#365B82]v161.0[/color] — متصفح مفتوح المصدر يركز على الخصوصية
+[size=12][url=https://www.mozilla.org/firefox/new/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/en-US/Firefox%20Setup%20160.0.1.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/09/mozilla-firefox-1550.html]الشرح في المدونة[/url][/size]
+
+[b]Opera[/b] [color=#365B82]v141.0.6089.33[/color] — متصفح سريع بشريط جانبي و VPN مجاني مدمج
+[size=12][url=https://www.opera.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://get.geo.opera.com/pub/opera/desktop/141.0.6089.33/win/Opera_141.0.6089.33_Setup_x64.exe]تحميل مباشر[/url][/size]
+
+[b]Opera GX[/b] [color=#365B82]v140.0.6074.73[/color] — نسخة اللاعبين من أوبرا مع التحكم في استهلاك الموارد
+[size=12][url=https://www.opera.com/gx]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://get.geo.opera.com/pub/opera_gx/140.0.6074.73/win/Opera_GX_140.0.6074.73_Setup_x64.exe]تحميل مباشر[/url][/size]
+
+[b]Tor Browser[/b] [color=#365B82]v16.0.3[/color] — تصفح مجهول الهوية عبر شبكة تور
+[size=12][url=https://www.torproject.org/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-x86_64-portable-16.0.3.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/09/tor-browser-15021.html]الشرح في المدونة[/url][/size]
+
+[b]Vivaldi[/b] [color=#365B82]v8.3.4191.47[/color] — متصفح قابل للتخصيص بدرجة كبيرة للمحترفين
+[size=12][url=https://vivaldi.com/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.47.x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/02/vivaldi-65-build-320663-update-9.html]الشرح في المدونة[/url][/size]
+
+[b]Waterfox[/b] [color=#365B82]v6.7.9[/color] — متصفح مبني على فايرفوكس يركز على الخصوصية
+[size=12][url=https://www.waterfox.net/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://cdn.waterfox.com/waterfox/releases/6.7.9/WINNT_x86_64/Waterfox%20Setup%206.7.9.exe]تحميل مباشر[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]أدوات مكتبية و PDF (9)[/color][/b][/size]
+
+[b]Adobe Acrobat Reader[/b] [color=#365B82]v2026.003.22110[/color] — قارئ PDF الرسمي المجاني من أدوبي
+[size=12][url=https://get.adobe.com/reader/otherversions]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://ardownload3.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322110/AcroRdrDCx642600322110_MUI.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/adobe-acrobat-reader-pdf-2600322110.html]الشرح في المدونة[/url][/size]
+
+[b]calibre[/b] [color=#365B82]v9.19.0[/color] — إدارة الكتب الإلكترونية وتحويلها
+[size=12][url=https://calibre-ebook.com/download_windows]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.calibre-ebook.com/9.19.0/calibre-64bit-9.19.0.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/calibre-9190.html]الشرح في المدونة[/url][/size]
+
+[b]Foxit PDF Reader[/b] [color=#365B82]v2026.2.1.39815[/color] — قارئ PDF سريع مع تعليق وتعبئة نماذج
+[size=12][url=https://www.foxit.com/pdf-reader/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://cdn01.foxitsoftware.com/product/reader/desktop/win/2026.2.1/FoxitPDFReader202621_L10N_Setup_x64.exe]تحميل مباشر[/url][/size]
+
+[b]LibreOffice[/b] [color=#365B82]v26.8.3[/color] — حزمة أوفيس مجانية كاملة تدعم العربية
+[size=12][url=https://www.libreoffice.org/download/download-libreoffice/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/libreoffice-download.html]الشرح في المدونة[/url][/size]
+
+[b]ONLYOFFICE[/b] [color=#365B82]v10.0.0[/color] — حزمة أوفيس بتوافق عالٍ مع ملفات مايكروسوفت
+[size=12][url=https://www.onlyoffice.com/desktop.aspx]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/ONLYOFFICE/DesktopEditors/releases/download/v10.0.0/DesktopEditors_x64.exe]تحميل مباشر[/url][/size]
+
+[b]PDF24 Creator[/b] [color=#365B82]v11.36.1[/color] — حزمة PDF مجانية: تحويل ودمج وضغط
+[size=12][url=https://www.pdf24.org/en/creator/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/pdf24-creator-download.html]الشرح في المدونة[/url][/size]
+
+[b]SumatraPDF[/b] [color=#365B82]v3.6.1[/color] — قارئ PDF خفيف وسريع جدًا
+[size=12][url=https://www.sumatrapdfreader.org/download-free-pdf-viewer]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/sumatrapdf-pdf-361.html]الشرح في المدونة[/url][/size]
+
+[b]WPS Office[/b] [color=#365B82]v12.2.0.23196[/color] — حزمة أوفيس خفيفة بواجهة مألوفة
+[size=12][url=https://www.wps.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://wdl1.pcfg.cache.wpscdn.com/wpsdl/wpsoffice/download/12.2.0.23196/500.1001/WPSOffice_23196.exe]تحميل مباشر[/url][/size]
+
+[b]Zotero[/b] [color=#365B82]v10.0.9[/color] — مدير المراجع والمصادر البحثية
+[size=12][url=https://www.zotero.org/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/zotero-10.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]ضغط وأرشفة (5)[/color][/b][/size]
+
+[b]7-Zip[/b] [color=#365B82]v26.06[/color] — ضغط وفك ضغط الملفات مجانًا
+[size=12][url=https://www.7-zip.org/download.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/7zip-download.html]الشرح في المدونة[/url][/size]
+
+[b]Bandizip[/b] [color=#365B82]v7.47[/color] — ضغط سريع بواجهة عصرية
+[size=12][url=https://www.bandisoft.com/bandizip/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE]تحميل مباشر[/url][/size]
+
+[b]NanaZip[/b] [color=#365B82]v7.0.1882.0[/color] — نسخة حديثة من 7-Zip مصممة لويندوز 11
+[size=12][url=https://github.com/M2Team/NanaZip]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/M2Team/NanaZip/releases/download/7.0.1882.0/NanaZip_7.0.1882.0.msixbundle]تحميل مباشر[/url][/size]
+
+[b]PeaZip[/b] [color=#365B82]v11.4.0[/color] — أرشيف مجاني يدعم أكثر من 200 صيغة
+[size=12][url=https://peazip.github.io/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/peazip/PeaZip/releases/download/11.4.0/peazip-11.4.0.WIN64.exe]تحميل مباشر[/url][/size]
+
+[b]WinRAR[/b] [color=#365B82]v7.23[/color] — ضغط الملفات الشهير بصيغ RAR وZIP
+[size=12][url=https://www.rarlab.com/download.htm]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.rarlab.com/rar/winrar-x64-723.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2025/12/winrar-720-beta-3-final-multilingual.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]أدوات النظام (18)[/color][/b][/size]
+
+[b]Autoruns[/b] [color=#365B82]v14.3[/color] — تحكم كامل بما يعمل مع بدء تشغيل ويندوز
+[size=12][url=https://learn.microsoft.com/sysinternals/downloads/autoruns]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.sysinternals.com/files/Autoruns.zip]تحميل مباشر[/url][/size]
+
+[b]BleachBit[/b] [color=#365B82]v6.0.6[/color] — تنظيف النظام وحماية الخصوصية
+[size=12][url=https://www.bleachbit.org/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.bleachbit.org/BleachBit-6.0.6-setup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/bleachbit.html]الشرح في المدونة[/url][/size]
+
+[b]Bulk Rename Utility[/b] [color=#365B82]v4.1.0.1[/color] — إعادة تسمية آلاف الملفات دفعة واحدة
+[size=12][url=https://www.bulkrenameutility.co.uk/Download.php]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/02/bulk-rename.html]الشرح في المدونة[/url][/size]
+
+[b]CPU-Z[/b] [color=#365B82]v3.02[/color] — معلومات تفصيلية عن المعالج واللوحة والذاكرة
+[size=12][url=https://www.cpuid.com/softwares/cpu-z.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.cpuid.com/cpu-z/cpu-z_3.02-en.exe]تحميل مباشر[/url][/size]
+
+[b]CrystalDiskInfo[/b] [color=#365B82]v9.9.5[/color] — فحص صحة القرص الصلب ودرجة حرارته
+[size=12][url=https://crystalmark.info/en/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/crystaldiskinfo-check-disk-health.html]الشرح في المدونة[/url][/size]
+
+[b]DDU[/b] [color=#365B82]v18.1.5.3[/color] — إزالة تعريفات كروت الشاشة من جذورها
+[size=12][url=https://www.wagnardsoft.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.wagnardsoft.com/DDU/download/DDU%20v18.1.5.3_setup.exe]تحميل مباشر[/url][/size]
+
+[b]Everything[/b] [color=#365B82]v1.4.1.1032[/color] — بحث فوري عن أي ملف في ويندوز
+[size=12][url=https://www.voidtools.com/downloads/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.voidtools.com/Everything-1.4.1.1032.x64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/everything-1411032.html]الشرح في المدونة[/url][/size]
+
+[b]GPU-Z[/b] [color=#365B82]v2.72.0[/color] — معلومات تفصيلية عن كرت الشاشة وحساساته
+[size=12][url=https://www.techpowerup.com/gpuz/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://us1-dl.techpowerup.com/files/GPU-Z.2.72.0.exe]تحميل مباشر[/url][/size]
+
+[b]HWiNFO[/b] [color=#365B82]v8.60[/color] — تقرير شامل عن كل قطع الجهاز وحرارتها
+[size=12][url=https://www.hwinfo.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.sac.sk/download/utildiag/hwi_860x.exe]تحميل مباشر[/url][/size]
+
+[b]Microsoft PowerToys[/b] [color=#365B82]v0.102.3101.0[/color] — مجموعة أدوات مايكروسوفت الرسمية لويندوز
+[size=12][url=https://learn.microsoft.com/en-us/windows/powertoys/install]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/powertoys-download.html]الشرح في المدونة[/url][/size]
+
+[b]Process Explorer[/b] [color=#365B82]v17.21[/color] — مدير مهام متقدم من مايكروسوفت
+[size=12][url=https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.sysinternals.com/files/ProcessExplorer.zip]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/process-explorer-1721.html]الشرح في المدونة[/url][/size]
+
+[b]Revo Uninstaller[/b] [color=#365B82]v2.7.2[/color] — إزالة البرامج من جذورها مع بقاياها
+[size=12][url=https://www.revouninstaller.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://revouninstaller.b-cdn.net/ruf272/revosetup.exe]تحميل مباشر[/url][/size]
+
+[b]Rufus[/b] [color=#365B82]v4.16[/color] — إنشاء فلاشة USB إقلاعية من أي ملف ISO
+[size=12][url=https://rufus.ie/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/rufus-usb-iso.html]الشرح في المدونة[/url][/size]
+
+[b]Speccy[/b] [color=#365B82]v1.34.84[/color] — ملخص سريع لمواصفات جهازك
+[size=12][url=https://www.ccleaner.com/speccy]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.ccleaner.com/spsetup134.exe]تحميل مباشر[/url][/size]
+
+[b]TreeSize Free[/b] [color=#365B82]v4.8.1.610[/color] — معرفة أحجام المجلدات وما يملأ القرص
+[size=12][url=https://www.jam-software.com/treesize_free]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://downloads.jam-software.de/treesize_free/archive/v4.8.1.610/TreeSizeFreeSetup.exe]تحميل مباشر[/url][/size]
+
+[b]Ventoy[/b] [color=#365B82]v1.1.18[/color] — فلاشة إقلاع متعددة الأنظمة بنسخ الملفات فقط
+[size=12][url=https://www.ventoy.net/en/download.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/ventoy-1118.html]الشرح في المدونة[/url][/size]
+
+[b]WinDirStat[/b] [color=#365B82]v2.9.3[/color] — اكتشف ما يملأ قرصك بالرسوم
+[size=12][url=https://windirstat.net/download.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/windirstat-analyze-disk-space.html]الشرح في المدونة[/url][/size]
+
+[b]WizTree[/b] [color=#365B82]v4.34[/color] — الأسرع في كشف ما يملأ القرص
+[size=12][url=https://www.diskanalyzer.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://diskanalyzer.com/files/wiztree_4_34_setup.exe]تحميل مباشر[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]وسائط متعددة (14)[/color][/b][/size]
+
+[b]AIMP[/b] [color=#365B82]v5.10.2418[/color] — مشغل موسيقى أنيق مع محول صيغ ومسجل
+[size=12][url=https://www.aimp.ru/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://aimp.ru/files/windows/builds/aimp_5.10.2418_w64.exe]تحميل مباشر[/url][/size]
+
+[b]Audacity[/b] [color=#365B82]v4.0.2[/color] — تسجيل وتحرير الصوت مجانًا
+[size=12][url=https://www.audacityteam.org/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/audacity-download.html]الشرح في المدونة[/url][/size]
+
+[b]foobar2000[/b] [color=#365B82]v2.26.3[/color] — مشغل صوتيات احترافي خفيف وقابل للتخصيص
+[size=12][url=https://www.foobar2000.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.foobar2000.org/files/foobar2000-x64_v2.26.3.exe]تحميل مباشر[/url][/size]
+
+[b]HandBrake[/b] [color=#365B82]v1.11.2[/color] — تحويل الفيديو وضغطه بجودة عالية
+[size=12][url=https://handbrake.fr/downloads.php]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/handbrake-convert-compress-video.html]الشرح في المدونة[/url][/size]
+
+[b]K-Lite Codec Pack[/b] [color=#365B82]v20.2.0[/color] — حزمة ترميز لحل مشاكل تشغيل الصوت والفيديو
+[size=12][url=https://codecguide.com/download_k-lite_codec_pack_standard.htm]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/04/k-lite-codec-pack-1826.html]الشرح في المدونة[/url][/size]
+
+[b]MediaInfo[/b] [color=#365B82]v26.10[/color] — عرض التفاصيل التقنية لملفات الصوت والفيديو
+[size=12][url=https://mediaarea.net/en/MediaInfo]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://mediaarea.net/download/binary/mediainfo/26.10/MediaInfo_CLI_26.10_Windows_x64.zip]تحميل مباشر[/url][/size]
+
+[b]Mp3tag[/b] [color=#365B82]v3.05[/color] — محرر وسوم ملفات الصوت دفعة واحدة
+[size=12][url=https://www.mp3tag.de/en/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.mp3tag.de/mp3tagv305setup.exe]تحميل مباشر[/url][/size]
+
+[b]MPC-HC[/b] [color=#365B82]v2.8.5[/color] — مشغّل فيديو كلاسيكي خفيف
+[size=12][url=https://github.com/clsid2/mpc-hc/releases]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/04/media-player-classic-home-cinema-220.html]الشرح في المدونة[/url][/size]
+
+[b]MusicBee[/b] — مدير موسيقى متكامل للمكتبات الكبيرة
+[size=12][url=https://getmusicbee.com/]الموقع الرسمي[/url][/size]
+
+[b]OBS Studio[/b] [color=#365B82]v33.0.3[/color] — تسجيل الشاشة والبث المباشر
+[size=12][url=https://obsproject.com/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/obs-studio-download.html]الشرح في المدونة[/url][/size]
+
+[b]PotPlayer[/b] [color=#365B82]v26.10.21.0[/color] — مشغل فيديو خفيف يشغل كل الصيغ
+[size=12][url=https://potplayer.daum.net/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe]تحميل مباشر[/url][/size]
+
+[b]Shotcut[/b] [color=#365B82]v26.11.15[/color] — محرر فيديو مفتوح المصدر كامل المزايا
+[size=12][url=https://shotcut.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-win64-26.11.15.exe]تحميل مباشر[/url][/size]
+
+[b]SMPlayer[/b] [color=#365B82]v26.8.29[/color] — مشغل وسائط بسيط بمحرك mpv القوي
+[size=12][url=https://www.smplayer.info/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/smplayer-dev/smplayer/releases/download/v26.8.29/smplayer-26.8.29-x64-unsigned.exe]تحميل مباشر[/url][/size]
+
+[b]VLC media player[/b] [color=#365B82]v3.0.24[/color] — مشغّل الوسائط الذي يشغّل كل الصيغ
+[size=12][url=https://www.videolan.org/vlc/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/vlc-media-player-download.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]رسوم وتصميم (10)[/color][/b][/size]
+
+[b]Blender[/b] [color=#365B82]v5.3.0[/color] — تصميم ثلاثي الأبعاد وتحريك احترافي مجاني
+[size=12][url=https://www.blender.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi]تحميل مباشر[/url][/size]
+
+[b]darktable[/b] [color=#365B82]v5.6.2[/color] — معالجة صور RAW للمصورين
+[size=12][url=https://www.darktable.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/darktable-org/darktable/releases/download/release-5.6.2/darktable-5.6.2-win64.exe]تحميل مباشر[/url][/size]
+
+[b]GIMP[/b] [color=#365B82]v3.2.8[/color] — محرر الصور المجاني البديل عن فوتوشوب
+[size=12][url=https://www.gimp.org/downloads/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.6-setup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/gimp-download.html]الشرح في المدونة[/url][/size]
+
+[b]Inkscape[/b] [color=#365B82]v1.4.4[/color] — تصميم رسوميات متجهة احترافي
+[size=12][url=https://inkscape.org/release/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed_xMx7DJV.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/10/inkscape-download.html]الشرح في المدونة[/url][/size]
+
+[b]IrfanView[/b] [color=#365B82]v4.76[/color] — عارض صور سريع مع تحويل دفعات
+[size=12][url=https://www.irfanview.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.fileforum.com/download/967963863-1/iview476_x64_setup.exe]تحميل مباشر[/url][/size]
+
+[b]Krita[/b] [color=#365B82]v5.3.5[/color] — الرسم الرقمي الحر بفرش احترافية
+[size=12][url=https://krita.org/en/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/krita-535.html]الشرح في المدونة[/url][/size]
+
+[b]Paint.NET[/b] [color=#365B82]v5.2[/color] — محرر صور ورسوم سريع وبسيط
+[size=12][url=https://www.getpaint.net/download.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.x64.zip]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/paintnet-52.html]الشرح في المدونة[/url][/size]
+
+[b]ScreenToGif[/b] [color=#365B82]v2.43.2[/color] — تسجيل الشاشة كصور متحركة GIF
+[size=12][url=https://www.screentogif.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/NickeManarin/ScreenToGif/releases/download/2.43.2/ScreenToGif.2.43.2.Setup.x64.msi]تحميل مباشر[/url][/size]
+
+[b]ShareX[/b] [color=#365B82]v22.5.0[/color] — لقطات شاشة وتسجيل مع مشاركة فورية
+[size=12][url=https://getsharex.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe]تحميل مباشر[/url][/size]
+
+[b]XnView MP[/b] [color=#365B82]v1.12.3.0[/color] — عارض ومنظم صور يدعم أكثر من 500 صيغة
+[size=12][url=https://www.xnview.com/en/xnviewmp/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.xnview.com/old_versions/XnView_MP/XnView_MP-1.12.3-win-x64.exe]تحميل مباشر[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]مطورين (14)[/color][/b][/size]
+
+[b]Android Studio[/b] [color=#365B82]v2026.2.2.11[/color] — البيئة الرسمية لتطوير تطبيقات أندرويد
+[size=12][url=https://developer.android.com/studio]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-windows.exe]تحميل مباشر[/url][/size]
+
+[b]DBeaver[/b] [color=#365B82]v26.2.5.2[/color] — مدير قواعد بيانات شامل يدعم كل الأنواع
+[size=12][url=https://dbeaver.io/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-windows-aarch64.exe]تحميل مباشر[/url][/size]
+
+[b]Git for Windows[/b] [color=#365B82]v2.56.1[/color] — نظام التحكم بالإصدارات
+[size=12][url=https://gitforwindows.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/git-for-windows-2561.html]الشرح في المدونة[/url][/size]
+
+[b]IntelliJ IDEA Community[/b] [color=#365B82]v2025.3[/color] — بيئة تطوير جافا وكوتلن المجانية من JetBrains
+[size=12][url=https://www.jetbrains.com/idea/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.jetbrains.com/idea/idea-2025.3.exe]تحميل مباشر[/url][/size]
+
+[b]Node.js LTS[/b] [color=#365B82]v26.13.1[/color] — بيئة تشغيل جافاسكريبت للخوادم والأدوات
+[size=12][url=https://nodejs.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi]تحميل مباشر[/url][/size]
+
+[b]Notepad++[/b] [color=#365B82]v8.9.9.1[/color] — محرر نصوص وأكواد خفيف وسريع
+[size=12][url=https://notepad-plus-plus.org/downloads/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/05/notepad-8961-portable.html]الشرح في المدونة[/url][/size]
+
+[b]PuTTY[/b] [color=#365B82]v0.85.0.0[/color] — عميل SSH الشهير للاتصال بالخوادم
+[size=12][url=https://www.putty.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://the.earth.li/~sgtatham/putty/0.85/w64/putty-64bit-0.85-installer.msi]تحميل مباشر[/url][/size]
+
+[b]PyCharm Community[/b] [color=#365B82]v2025.2.6.1[/color] — بيئة تطوير بايثون المجانية من JetBrains
+[size=12][url=https://www.jetbrains.com/pycharm/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.jetbrains.com/python/pycharm-community-2025.2.6.1.exe]تحميل مباشر[/url][/size]
+
+[b]Python[/b] [color=#365B82]v3.15.2[/color] — لغة البرمجة الأشهر للمبتدئين والمحترفين
+[size=12][url=https://www.python.org/downloads/windows/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/python-3152.html]الشرح في المدونة[/url][/size]
+
+[b]Sublime Text[/b] — محرر نصوص سريع وأنيق للمبرمجين
+[size=12][url=https://www.sublimetext.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.sublimetext.com/sublime_text_build_4215_x64.zip]تحميل مباشر[/url][/size]
+
+[b]Visual Studio Code[/b] [color=#365B82]v1.148.0[/color] — محرر الأكواد الأشهر من مايكروسوفت
+[size=12][url=https://code.visualstudio.com/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/VSCodeUserSetup-x64-1.148.0.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/visual-studio-code-1148.html]الشرح في المدونة[/url][/size]
+
+[b]VSCodium[/b] [color=#365B82]v1.143.17232[/color] — VS Code ببناء مفتوح المصدر بدون تتبع
+[size=12][url=https://vscodium.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe]تحميل مباشر[/url][/size]
+
+[b]Windows Terminal[/b] [color=#365B82]v1.25.3131.0[/color] — طرفية ويندوز الحديثة بتبويبات متعددة
+[size=12][url=https://github.com/microsoft/terminal]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/microsoft/terminal/releases/download/v1.25.3131.0/Microsoft.WindowsTerminal_1.25.3131.0_8wekyb3d8bbwe.msixbundle]تحميل مباشر[/url][/size]
+
+[b]WinMerge[/b] [color=#365B82]v2.16.60.2[/color] — مقارنة الملفات والمجلدات ودمجها
+[size=12][url=https://winmerge.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/WinMerge/winmerge/releases/download/v2.16.60.2/WinMerge-2.16.60.2-x64-PerUser-Setup.exe]تحميل مباشر[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]إنترنت وشبكات (11)[/color][/b][/size]
+
+[b]Angry IP Scanner[/b] [color=#365B82]v3.12.2[/color] — فحص سريع لأجهزة الشبكة المحلية
+[size=12][url=https://angryip.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/angryip/ipscan/releases/download/3.12.2/ipscan-3.12.2-setup.exe]تحميل مباشر[/url][/size]
+
+[b]AnyDesk[/b] [color=#365B82]v8.1.1[/color] — سطح مكتب عن بعد سريع وخفيف
+[size=12][url=https://anydesk.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.anydesk.com/AnyDesk.exe]تحميل مباشر[/url][/size]
+
+[b]Deluge[/b] [color=#365B82]v2.2.0[/color] — عميل تورنت خفيف مفتوح المصدر
+[size=12][url=https://deluge-torrent.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=http://download.deluge-torrent.org/windows/deluge-2.2.0-win64-setup.exe]تحميل مباشر[/url][/size]
+
+[b]FileZilla[/b] — عميل FTP الشهير لنقل الملفات
+[size=12][url=https://filezilla-project.org/]الموقع الرسمي[/url][/size]
+
+[b]Free Download Manager[/b] [color=#365B82]v6.36.0.7128[/color] — مدير تحميلات يسرع الملفات ويكمل المتوقف
+[size=12][url=https://www.freedownloadmanager.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://dn3.freedownloadmanager.org/6/latest/fdm_x64_setup.exe]تحميل مباشر[/url][/size]
+
+[b]Nmap[/b] [color=#365B82]v7.80[/color] — فحص الشبكات والمنافذ للمحترفين
+[size=12][url=https://nmap.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://nmap.org/dist/nmap-7.80-setup.exe]تحميل مباشر[/url][/size]
+
+[b]qBittorrent[/b] [color=#365B82]v5.3.1[/color] — عميل تورنت مجاني ومفتوح المصدر بلا إعلانات
+[size=12][url=https://www.qbittorrent.org/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/qbittorrent-531.html]الشرح في المدونة[/url][/size]
+
+[b]RustDesk[/b] [color=#365B82]v1.5.3[/color] — سطح مكتب عن بعد مفتوح المصدر ويعمل بخادم ذاتي
+[size=12][url=https://rustdesk.com/]الموقع الرسمي[/url][/size]
+
+[b]Thunderbird[/b] [color=#365B82]v161.0[/color] — برنامج بريد مجاني مفتوح المصدر
+[size=12][url=https://www.thunderbird.net/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/thunderbird-1610.html]الشرح في المدونة[/url][/size]
+
+[b]WinSCP[/b] [color=#365B82]v6.7.1[/color] — نقل الملفات عبر SFTP وFTP
+[size=12][url=https://winscp.net/eng/download.php]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1-Setup.exe/download]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/winscp-sftp-ftp-671.html]الشرح في المدونة[/url][/size]
+
+[b]Wireshark[/b] [color=#365B82]v4.6.10[/color] — تحليل حركة الشبكات باحتراف
+[size=12][url=https://www.wireshark.org/download.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/wireshark-4610.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]اتصالات وبريد (5)[/color][/b][/size]
+
+[b]Discord[/b] [color=#365B82]v1.0.9270[/color] — دردشة صوتية ونصية للمجتمعات واللاعبين
+[size=12][url=https://discord.com/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9270/DiscordSetup.exe]تحميل مباشر[/url][/size]
+
+[b]Signal[/b] [color=#365B82]v8.36.0[/color] — مراسلة مشفرة تركز على الخصوصية
+[size=12][url=https://signal.org/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://updates.signal.org/desktop/signal-desktop-win-8.36.0.exe]تحميل مباشر[/url][/size]
+
+[b]Telegram Desktop[/b] [color=#365B82]v7.4.7[/color] — مراسلة سريعة مفتوحة المصدر
+[size=12][url=https://desktop.telegram.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/02/telegram-41416-final-update-for-all-os.html]الشرح في المدونة[/url][/size]
+
+[b]WhatsApp[/b] — واتساب الرسمي لسطح المكتب
+[size=12][url=https://www.whatsapp.com/download]الموقع الرسمي[/url][/size]
+
+[b]Zoom[/b] [color=#365B82]v7.2.51704[/color] — اجتماعات فيديو للعمل والتعليم
+[size=12][url=https://zoom.us/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://zoom.us/client/7.2.5.51704/ZoomInstallerFull.msi?archType=x64]تحميل مباشر[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]أمن وحماية (5)[/color][/b][/size]
+
+[b]Bitwarden[/b] [color=#365B82]v2026.11.0[/color] — مدير كلمات مرور مفتوح المصدر مع مزامنة
+[size=12][url=https://bitwarden.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe]تحميل مباشر[/url][/size]
+
+[b]Cryptomator[/b] [color=#365B82]v1.19.7[/color] — تشفير ملفاتك قبل رفعها للسحابة
+[size=12][url=https://cryptomator.org/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi]تحميل مباشر[/url][/size]
+
+[b]KeePassXC[/b] [color=#365B82]v2.8.0[/color] — مدير كلمات مرور مجاني يعمل دون إنترنت
+[size=12][url=https://keepassxc.org/download/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/keepassxc-280.html]الشرح في المدونة[/url][/size]
+
+[b]Malwarebytes[/b] [color=#365B82]v5.7.3.376[/color] — فحص وإزالة البرمجيات الخبيثة عند الطلب
+[size=12][url=https://www.malwarebytes.com/]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://data-cdn.mbamupdates.com/web/mb5-setup-consumer/offline/mb5-setup-consumer-5.7.3.376-167.0.5780-1.0.115771.exe]تحميل مباشر[/url][/size]
+
+[b]VeraCrypt[/b] [color=#365B82]v1.26.31[/color] — تشفير الملفات والأقراص كاملًا
+[size=12][url=https://veracrypt.io/en/Downloads.html]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/veracrypt-12631.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]الذكاء الاصطناعي (3)[/color][/b][/size]
+
+[b]GPT4All[/b] [color=#365B82]v3.10.0[/color] — تشغيل نماذج لغوية محليًا بدون إنترنت
+[size=12][url=https://www.nomic.ai/gpt4all]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/nomic-ai/gpt4all/releases/download/v3.10.0/gpt4all-installer-win64-arm-v3.10.0.exe]تحميل مباشر[/url][/size]
+
+[b]LM Studio[/b] — واجهة سهلة لتشغيل نماذج الذكاء الاصطناعي محليًا
+[size=12][url=https://lmstudio.ai/]الموقع الرسمي[/url][/size]
+
+[b]Ollama[/b] [color=#365B82]v0.40.19[/color] — تشغيل نماذج الذكاء الاصطناعي محليًا على جهازك
+[size=12][url=https://ollama.com/download]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://github.com/ollama/ollama/releases/download/v0.40.19/OllamaSetup.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2026/11/ollama.html]الشرح في المدونة[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=16][b][color=#1B2FA0]أنظمة وهمية (2)[/color][/b][/size]
+
+[b]VirtualBox[/b] [color=#365B82]v7.2.22[/color] — أجهزة وهمية لتشغيل أنظمة متعددة
+[size=12][url=https://www.virtualbox.org/wiki/Downloads]الموقع الرسمي[/url] [color=#365B82]•[/color] [url=https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe]تحميل مباشر[/url] [color=#365B82]•[/color] [url=https://almoatn.blogspot.com/2024/03/virtualbox.html]الشرح في المدونة[/url][/size]
+
+[b]VMware Workstation Pro[/b] — محاكاة افتراضية احترافية أصبحت مجانية للجميع
+[size=12][url=https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion]الموقع الرسمي[/url][/size]
+
+[size=12][color=#365B82]──────────────────────[/color][/size]
+
+[size=13][b]طريقة أسرع:[/b] كل هذه البرامج تثبَّت بأمر واحد لكل برنامج عبر winget (مدمج في ويندوز 11) — الأوامر الجاهزة للنسخ في النسخة التفاعلية على المدونة: [url=https://almoatn.blogspot.com/p/blog-page_68.html]https://almoatn.blogspot.com/p/blog-page_68.html[/url][/size]
+
+[size=12][color=#365B82]فريق سودان نت — الدار داركم[/color][/size]
