@@ -1,0 +1,632 @@
+{
+ "7-Zip": {
+  "winget": "7zip.7zip",
+  "version": "26.06",
+  "arches": {
+   "x86": {
+    "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606.exe",
+    "type": "exe"
+   },
+   "x64": {
+    "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe",
+    "type": "exe"
+   },
+   "arm": {
+    "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
+    "type": "exe"
+   },
+   "arm64": {
+    "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm64.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "Adobe Acrobat Reader": {
+  "winget": "Adobe.Acrobat.Reader.64-bit",
+  "version": "26.003.22110",
+  "arches": {
+   "x64": {
+    "url": "https://ardownload3.adobe.com/pub/adobe/acrobat/win/AcrobatDC/2600322110/AcroRdrDCx642600322110_MUI.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "Audacity": {
+  "winget": "Audacity.Audacity",
+  "version": "4.0.2.263060742",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+    "type": "wix"
+   },
+   "arm64": {
+    "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "BleachBit": {
+  "winget": "BleachBit.BleachBit",
+  "version": "6.0.6.633",
+  "arches": {
+   "x86": {
+    "url": "https://download.bleachbit.org/BleachBit-6.0.6-setup.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Brave": {
+  "winget": "Brave.Brave",
+  "version": "158.1.100.58",
+  "arches": {
+   "x86": {
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetup32.exe",
+    "type": "exe"
+   },
+   "x64": {
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetup.exe",
+    "type": "exe"
+   },
+   "arm64": {
+    "url": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetupArm64.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "Bulk Rename Utility": {
+  "winget": "TGRMNSoftware.BulkRenameUtility",
+  "version": "4.1.0.1",
+  "arches": {
+   "x86": {
+    "url": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe",
+    "type": "inno"
+   },
+   "x64": {
+    "url": "https://www.s3.tgrmn.com/bru4/BRU_setup_4.1.0.1.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "CrystalDiskInfo": {
+  "winget": "CrystalDewWorld.CrystalDiskInfo",
+  "version": "9.9.5",
+  "arches": {
+   "x86": {
+    "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
+    "type": "inno"
+   },
+   "x64": {
+    "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
+    "type": "inno"
+   },
+   "arm64": {
+    "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
+    "type": "inno"
+   }
+  }
+ },
+ "Everything": {
+  "winget": "voidtools.Everything",
+  "version": "1.4.1.1032",
+  "arches": {
+   "x64": {
+    "url": "https://www.voidtools.com/Everything-1.4.1.1032.x64.msi",
+    "type": "wix"
+   },
+   "unknown": {
+    "url": "https://www.voidtools.com/Everything-1.4.1.1032.x64.zip",
+    "type": ""
+   },
+   "x86": {
+    "url": "https://www.voidtools.com/Everything-1.4.1.1032.x86.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "GIMP": {
+  "winget": "GIMP.GIMP",
+  "version": "3.2.6",
+  "arches": {
+   "x64": {
+    "url": "https://download.gimp.org/gimp/v3.2/windows/gimp-3.2.6-setup.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "Git for Windows": {
+  "winget": "Git.Git",
+  "version": "2.56.1",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
+    "type": "inno"
+   },
+   "arm64": {
+    "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-arm64.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "HandBrake": {
+  "winget": "HandBrake.HandBrake",
+  "version": "1.11.2",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+    "type": "nullsoft"
+   },
+   "arm64": {
+    "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Inkscape": {
+  "winget": "Inkscape.Inkscape",
+  "version": "1.4.4",
+  "arches": {
+   "x64": {
+    "url": "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed_xMx7DJV.msi",
+    "type": "wix"
+   },
+   "arm64": {
+    "url": "https://media.inkscape.org/dl/resources/file/inkscape-1.4.4_2026-05-05_dcaf3e7-x64.signed.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "K-Lite Codec Pack": {
+  "winget": "CodecGuide.K-LiteCodecPack.Standard",
+  "version": "20.2.0",
+  "arches": {
+   "x86": {
+    "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
+    "type": "inno"
+   },
+   "x64": {
+    "url": "https://files2.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "KeePassXC": {
+  "winget": "KeePassXCTeam.KeePassXC",
+  "version": "2.8.0",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x64.msi",
+    "type": "wix"
+   },
+   "arm64": {
+    "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "Krita": {
+  "winget": "KDE.Krita",
+  "version": "5.3.5.0",
+  "arches": {
+   "x64": {
+    "url": "https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "LibreOffice": {
+  "winget": "TheDocumentFoundation.LibreOffice",
+  "version": "26.8.3.1",
+  "arches": {
+   "x86": {
+    "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86/LibreOffice_26.8.3_Win_x86.msi",
+    "type": "msi"
+   },
+   "x64": {
+    "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+    "type": "msi"
+   },
+   "arm64": {
+    "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/aarch64/LibreOffice_26.8.3_Win_aarch64.msi",
+    "type": "msi"
+   }
+  }
+ },
+ "MPC-HC": {
+  "winget": "clsid2.mpc-hc",
+  "version": "2.8.5",
+  "arches": {
+   "x86": {
+    "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x86.exe",
+    "type": "inno"
+   },
+   "x64": {
+    "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "Microsoft Edge": {
+  "winget": "Microsoft.Edge",
+  "version": "156.0.4314.58",
+  "arches": {
+   "x64": {
+    "url": "https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseX64.msi",
+    "type": "msi"
+   },
+   "x86": {
+    "url": "https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseX86.msi",
+    "type": "msi"
+   },
+   "arm64": {
+    "url": "https://download.microsoft.com/download/6a05dff7-d4e0-4e1f-a773-efe3f9c17341/MicrosoftEdgeEnterpriseARM64.msi",
+    "type": "msi"
+   }
+  }
+ },
+ "Microsoft PowerToys": {
+  "winget": "Microsoft.PowerToys",
+  "version": "0.102.3101",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-x64.exe",
+    "type": "burn"
+   },
+   "arm64": {
+    "url": "https://github.com/microsoft/PowerToys/releases/download/v0.102.3101/PowerToysUserSetup-0.102.3101.0-arm64.exe",
+    "type": "burn"
+   }
+  }
+ },
+ "Mozilla Firefox": {
+  "winget": "Mozilla.Firefox",
+  "version": "160.0.1",
+  "arches": {
+   "x86": {
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win32/en-US/Firefox%20Setup%20160.0.1.exe",
+    "type": "nullsoft"
+   },
+   "x64": {
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/en-US/Firefox%20Setup%20160.0.1.exe",
+    "type": "nullsoft"
+   },
+   "arm64": {
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64-aarch64/en-US/Firefox%20Setup%20160.0.1.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Notepad++": {
+  "winget": "Notepad++.Notepad++",
+  "version": "8.9.9.1",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.exe",
+    "type": "nullsoft"
+   },
+   "x86": {
+    "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.exe",
+    "type": "nullsoft"
+   },
+   "arm64": {
+    "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.arm64.exe",
+    "type": "nullsoft"
+   },
+   "unknown": {
+    "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.zip",
+    "type": ""
+   }
+  }
+ },
+ "OBS Studio": {
+  "winget": "OBSProject.OBSStudio",
+  "version": "33.0.3",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Ollama": {
+  "winget": "Ollama.Ollama",
+  "version": "0.40.19",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/OllamaSetup.exe",
+    "type": "inno"
+   },
+   "arm64": {
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.19/OllamaSetup.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "PDF24 Creator": {
+  "winget": "geeksoftwareGmbH.PDF24Creator",
+  "version": "11.36.1",
+  "arches": {
+   "x64": {
+    "url": "https://download.pdf24.org/pdf24-creator-11.36.1-x64.msi",
+    "type": "wix"
+   },
+   "x86": {
+    "url": "https://download.pdf24.org/pdf24-creator-11.36.1-x86.msi",
+    "type": "wix"
+   },
+   "arm64": {
+    "url": "https://download.pdf24.org/pdf24-creator-11.36.1-arm64.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "Paint.NET": {
+  "winget": "dotPDN.PaintDotNet",
+  "version": "5.2",
+  "arches": {
+   "unknown": {
+    "url": "https://github.com/paintdotnet/release/releases/download/v5.2/paint.net.5.2.install.x64.zip",
+    "type": "zip"
+   }
+  }
+ },
+ "Process Explorer": {
+  "winget": "Microsoft.Sysinternals.ProcessExplorer",
+  "version": "17.21",
+  "arches": {
+   "unknown": {
+    "url": "https://download.sysinternals.com/files/ProcessExplorer.zip",
+    "type": "zip"
+   }
+  }
+ },
+ "Python": {
+  "winget": "Python.Python.3",
+  "version": "3.14.10",
+  "arches": {
+   "x86": {
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe",
+    "type": "burn"
+   },
+   "x64": {
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe",
+    "type": "burn"
+   },
+   "arm64": {
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe",
+    "type": "burn"
+   },
+   "unknown": {
+    "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-win32.zip",
+    "type": ""
+   }
+  }
+ },
+ "Rufus": {
+  "winget": "Rufus.Rufus",
+  "version": "4.16",
+  "arches": {
+   "x86": {
+    "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_x86.exe",
+    "type": "portable"
+   },
+   "x64": {
+    "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
+    "type": "portable"
+   },
+   "arm64": {
+    "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
+    "type": "portable"
+   }
+  }
+ },
+ "SumatraPDF": {
+  "winget": "SumatraPDF.SumatraPDF",
+  "version": "3.6.1",
+  "arches": {
+   "x86": {
+    "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-install.exe",
+    "type": "exe"
+   },
+   "unknown": {
+    "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1.zip",
+    "type": ""
+   },
+   "x64": {
+    "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64-install.exe",
+    "type": "exe"
+   },
+   "arm64": {
+    "url": "https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-arm64-install.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "Telegram Desktop": {
+  "winget": "Telegram.TelegramDesktop",
+  "version": "7.4.7",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x64-7.4.7.exe",
+    "type": "inno"
+   },
+   "x86": {
+    "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-x86-7.4.7.exe",
+    "type": "inno"
+   },
+   "arm64": {
+    "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-setup-win-arm-7.4.7.exe",
+    "type": "inno"
+   },
+   "unknown": {
+    "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
+    "type": ""
+   }
+  }
+ },
+ "Thunderbird": {
+  "winget": "Mozilla.Thunderbird",
+  "version": "161.0",
+  "arches": {
+   "x86": {
+    "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win32/en-US/Thunderbird%20Setup%20161.0.exe",
+    "type": "nullsoft"
+   },
+   "x64": {
+    "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "VLC media player": {
+  "winget": "VideoLAN.VLC",
+  "version": "3.0.24",
+  "arches": {
+   "x86": {
+    "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.exe",
+    "type": "nullsoft"
+   },
+   "unknown": {
+    "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/win32/vlc-3.0.24-win32.zip",
+    "type": ""
+   },
+   "x64": {
+    "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.exe",
+    "type": "nullsoft"
+   },
+   "arm64": {
+    "url": "https://download.videolan.org/pub/videolan/vlc/3.0.24/winarm64/vlc-3.0.24-winarm64.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Ventoy": {
+  "winget": "Ventoy.Ventoy",
+  "version": "1.1.18",
+  "arches": {
+   "unknown": {
+    "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.18/ventoy-1.1.18-windows.zip",
+    "type": "zip"
+   }
+  }
+ },
+ "VeraCrypt": {
+  "winget": "IDRIX.VeraCrypt",
+  "version": "1.26.31",
+  "arches": {
+   "x64": {
+    "url": "https://github.com/veracrypt/VeraCrypt/releases/download/VeraCrypt_1.26.31/VeraCrypt_Setup_x64_1.26.31.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "VirtualBox": {
+  "winget": "Oracle.VirtualBox",
+  "version": "7.2.22",
+  "arches": {
+   "x64": {
+    "url": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "Visual Studio Code": {
+  "winget": "Microsoft.VisualStudioCode",
+  "version": "1.148.0",
+  "arches": {
+   "x64": {
+    "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/VSCodeUserSetup-x64-1.148.0.exe",
+    "type": "inno"
+   },
+   "arm64": {
+    "url": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/661626d0e72f97806550790a98fb87116c9db825/VSCodeUserSetup-arm64-1.148.0.exe",
+    "type": "inno"
+   }
+  }
+ },
+ "WinDirStat": {
+  "winget": "WinDirStat.WinDirStat",
+  "version": "2.9.3",
+  "arches": {
+   "x86": {
+    "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x86.msi",
+    "type": "wix"
+   },
+   "x64": {
+    "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-x64.msi",
+    "type": "wix"
+   },
+   "arm64": {
+    "url": "https://github.com/windirstat/windirstat/releases/download/release/v2.9.3/WinDirStat-arm64.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "WinRAR": {
+  "winget": "RARLab.WinRAR",
+  "version": "7.23.0",
+  "arches": {
+   "x64": {
+    "url": "https://www.rarlab.com/rar/winrar-x64-723.exe",
+    "type": "exe"
+   }
+  }
+ },
+ "WinSCP": {
+  "winget": "WinSCP.WinSCP",
+  "version": "6.7.1",
+  "arches": {
+   "x86": {
+    "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1-Setup.exe/download",
+    "type": "inno"
+   }
+  }
+ },
+ "Wireshark": {
+  "winget": "WiresharkFoundation.Wireshark",
+  "version": "4.6.10",
+  "arches": {
+   "x64": {
+    "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "Zotero": {
+  "winget": "DigitalScholar.Zotero",
+  "version": "10.0.8",
+  "arches": {
+   "x86": {
+    "url": "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_win32_setup.exe",
+    "type": "nullsoft"
+   },
+   "x64": {
+    "url": "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_x64_setup.exe",
+    "type": "nullsoft"
+   },
+   "arm64": {
+    "url": "https://download.zotero.org/client/release/10.0.8/Zotero-10.0.8_arm64_setup.exe",
+    "type": "nullsoft"
+   }
+  }
+ },
+ "calibre": {
+  "winget": "calibre.calibre",
+  "version": "9.19.0",
+  "arches": {
+   "x64": {
+    "url": "https://download.calibre-ebook.com/9.19.0/calibre-64bit-9.19.0.msi",
+    "type": "wix"
+   }
+  }
+ },
+ "qBittorrent": {
+  "winget": "qBittorrent.qBittorrent",
+  "version": "5.3.1",
+  "arches": {
+   "x64": {
+    "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download",
+    "type": "nullsoft"
+   }
+  }
+ }
+}
